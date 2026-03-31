@@ -1,0 +1,77 @@
+employee_id,first_name,last_name,gender,department,role,employment_type,status,email,location,join_date,basic_salary,kpi_id,kpi_name,assigned_by,assignment_status,review_frequency,achieved_value,progress_percent
+EPS1001,Pallav,Naik,Female,Finance,Analyst,Contract,Active,pallavi@corpmail.in,Chennai,05-05-2019,3134169,KT-001,Revenue Target,EPS1051,Active,Monthly,84.81,100
+EPS1002,Neha,Shah,Female,Marketing,Marketing Manager,Full-Time,Active,neha.shah002@eps.in,Mumbai,09-03-2024,605963,KT-002,Code Review Completion Rate,EPS1029,Active,Sprint,27.54,27.8
+EPS1003,Parth,Das,Male,Marketing,Marketing Manager,Full-Time,Active,parth.das003@corpmail.in,Chennai,08-08-2023,1722540,KT-003,Sprint Velocity,EPS1012,Active,Sprint,4.42,147.3
+EPS1004,Ishita,Kumar,Female,HR,HRBP,Full-Time,Active,ishita.kumar004@work.org,Jaipur,08-12-2022,1330839,KT-004,Customer Satisfaction Score,EPS1059,Active,Monthly,2.37,79
+EPS1005,Manish,Mehta,Male,HR,HRBP,Full-Time,Active,manish.mehta005@corpmail.in,Jaipur,24-07-2019,1454854,KT-005,Feature Delivery On Time,EPS1070,Completed,Quarterly,4.13,4.6
+EPS1006,Suresh,Mehta,Male,Sales,Senior Sales Executive,Full-Time,Active,suresh.mehta006@corpmail.in,Chennai,09-09-2023,2954186,KT-006,Bug Resolution SLA,EPS1020,On Hold,Weekly,30.56,34
+EPS1007,Amit,Mathur,Male,Engineering,Software Engineer,Full-Time,Active,amit.mathur007@corpmail.in,Jaipur,04-11-2019,3413686,KT-007,Employee Retention Rate,EPS1070,Active,Quarterly,26.83,89.4
+EPS1008,Bhavna,Kulkarni,Female,Legal,Senior Counsel,Full-Time,Active,bhavna.kulkarni008@corpmail.in,Delhi,27-10-2023,2356219,KT-008,Budget Variance,EPS1064,Active,Monthly,87.56,109.5
+EPS1009,Girish,Menon,Male,Operations,Ops Lead,Contract,Inactive,girish.menon009@eps.in,Ahmedabad,24-09-2023,2646984,KT-009,Hiring TAT,EPS1037,Completed,Monthly,83.44,87.8
+EPS1010,Farhan,Desai,Male,Engineering,Senior Engineer,Full-Time,Active,farhan.desai010@company.com,Hyderabad,02-04-2021,1591680,KT-010,Campaign ROI,EPS1017,Active,Monthly,93,93
+EPS1011,Anika,Reddy,Female,Operations,Ops Analyst,Full-Time,Active,anika.reddy011@eps.in,Chennai,12-06-2019,1072745,KT-011,Payroll Processing Accuracy,EPS1049,On Hold,Monthly,96.73,101.8
+EPS1012,Rachna,Verma,Female,Marketing,Marketing Manager,Contract,Active,rachna.verma012@company.com,Delhi,16-11-2021,3188169,KT-012,Ops Process Adherence,EPS1041,Active,Monthly,156.73,150
+EPS1013,Charu,Iyer,Female,Engineering,Tech Lead,Part-Time,Active,charu.iyer013@corpmail.in,Delhi,05-12-2019,1209723,KT-013,Legal Compliance Rate,EPS1065,On Hold,Quarterly,40,47.1
+EPS1014,Lata,Tiwari,Female,Finance,Finance Manager,Full-Time,Active,lata.tiwari014@company.com,Chennai,15-10-2019,2540984,KT-014,Product Adoption Rate,EPS1050,Active,Monthly,34.97,36.8
+EPS1015,Divya,Reddy,Female,Operations,Ops Analyst,Contract,Active,divya.reddy015@eps.in,Delhi,10-05-2018,1176623,KT-015,Net Promoter Score,EPS1027,On Hold,Quarterly,4.44,148
+EPS1017,Manish,Anand,Male,Engineering,Engineering Manager,Contract,Active,manish.anand017@corpmail.in,Pune,23-12-2018,2548260,KT-016,,EPS1027,On Hold,Monthly,66.94,70.5
+EPS1018,Neha,Mathur,Female,HR,HR Manager,Full-Time,Inactive,neha.mathur018@corpmail.in,Bangalore,12-01-2020,1531750,KT-017,,EPS1047,Active,Sprint,13.36,13.5
+EPS1019,Vani,Iyer,Female,Finance,Financial Analyst,Full-Time,Inactive,vani.iyer019@company.com,Chennai,01-01-2023,2703839,KT-018,,EPS1006,On Hold,Sprint,92.45,150
+EPS1020,Naveen,Mehta,Male,Product,Product Director,Full-Time,Active,naveen.mehta020@corpmail.in,Hyderabad,26-02-2019,1465637,KT-019,,EPS1012,Active,Monthly,0.31,0.3
+EPS1021,Riya,Choudhary,Female,Engineering,Tech Lead,Full-Time,Active,riya.choudhary021@company.com,Hyderabad,12-09-2019,3134908,KT-020,,EPS1037,Active,Quarterly,57.78,58.4
+EPS1022,Sahil,Saxena,Male,Sales,Sales Manager,Full-Time,Active,sahil.saxena022@work.org,Ahmedabad,07-01-2021,2937377,KT-021,,EPS1020,Active,Weekly,57.37,150
+EPS1023,Priya,Singh,Female,Sales,Sales Executive,Contract,Active,priya.singh023@company.com,Mumbai,08-12-2019,667533,KT-022,,EPS1029,Active,Quarterly,37.02,46.3
+EPS1024,Aditi,Choudhary,Female,Engineering,Engineering Manager,Part-Time,Active,aditi.choudhary024@eps.in,Pune,07-04-2021,1100465,KT-023,,EPS1031,On Hold,Monthly,50.06,58.9
+EPS1025,Parth,Ghosh,Male,Product,Product Manager,Full-Time,Inactive,parth.ghosh025@corpmail.in,Chennai,17-01-2023,1239379,KT-024,,EPS1037,Completed,Monthly,89.88,94.6
+EPS1026,Tarun,Gupta,Male,Sales,Sales Manager,Full-Time,Active,tarun.gupta026@work.org,Jaipur,10-07-2019,1319633,KT-025,,EPS1059,Active,Monthly,79.57,150
+EPS1027,Girish,Choudhary,Male,Legal,Legal Counsel,Full-Time,Active,girish.choudhary027@work.org,Ahmedabad,17-06-2022,3054647,KT-026,,EPS1049,Active,Monthly,61.24,68
+EPS1028,Hina,Rao,Female,Marketing,Marketing Executive,Contract,Active,hina.rao028@corpmail.in,Pune,24-01-2024,2516337,KT-027,,EPS1031,Active,Monthly,77.15,77.9
+EPS1029,Jayesh,Dutta,Male,HR,HR Manager,Full-Time,Inactive,jayesh.dutta029@eps.in,Pune,28-05-2019,2376300,KT-028,,EPS1047,Completed,Quarterly,27.3,150
+EPS1030,Hemant,Mishra,Male,Finance,Financial Analyst,Full-Time,Active,hemant.mishra030@work.org,Pune,19-11-2019,2351231,KT-029,,EPS1051,On Hold,Monthly,30.93,51.5
+EPS1031,Kunal,Rastogi,Male,Product,Senior PM,Full-Time,Active,kunal.rastogi031@eps.in,Delhi,06-04-2018,2726235,KT-030,,EPS1059,On Hold,Quarterly,97.48,114.7
+EPS1033,Rohan,Krishnan,Male,HR,HR Manager,Full-Time,On Leave,rohan.krishnan033@eps.in,Chennai,28-02-2022,2610282,KT-031,,EPS1003,Active,Monthly,77.07,96.3
+EPS1034,Sarita,Menon,Female,Engineering,Software Engineer,Contract,Active,sarita.menon034@work.org,Bangalore,17-12-2023,1218296,KT-032,,EPS1038,Completed,Sprint,7.22,9
+EPS1035,Komal,Saxena,Female,Operations,Operations Manager,Full-Time,Active,komal.saxena035@eps.in,Pune,05-02-2021,675062,KT-033,,EPS1003,Completed,Sprint,1.72,43
+EPS1036,Charu,Gupta,Female,Operations,Operations Manager,Contract,Active,charu.gupta036@eps.in,Hyderabad,15-04-2022,3105377,KT-034,,EPS1007,Active,Monthly,2.68,6.7
+EPS1037,Namita,Pillai,Female,Operations,Ops Analyst,Full-Time,On Leave,namita.pillai037@company.com,Pune,24-02-2022,1572130,KT-035,,EPS1007,On Hold,Quarterly,4.9,122.5
+EPS1038,Girish,Mathur,Male,Marketing,Marketing Executive,Full-Time,Active,girish.mathur038@work.org,Pune,24-09-2020,1992082,KT-036,,EPS1020,Completed,Weekly,3.3,8.2
+EPS1039,Jayesh,Joshi,Male,Product,Senior PM,Full-Time,Inactive,jayesh.joshi039@company.com,Jaipur,04-10-2024,2373880,KT-037,,EPS1039,Active,Quarterly,53.79,63.3
+EPS1040,Anika,Das,Female,Legal,Legal Manager,Full-Time,Active,anika.das040@work.org,Jaipur,26-02-2021,1130172,KT-038,,EPS1039,Active,Monthly,48.37,50.9
+EPS1041,Riya,Sharma,Female,Marketing,Content Specialist,Part-Time,Inactive,riya.sharma041@company.com,Chennai,22-11-2024,1627068,KT-039,,EPS1007,Active,Monthly,96.47,107.2
+EPS1042,Abhishek,Tiwari,Male,Marketing,Marketing Executive,Full-Time,Active,abhishek.tiwari042@work.org,Ahmedabad,05-06-2018,1264559,KT-040,,EPS1047,On Hold,Monthly,23.03,38.4
+EPS1043,Isha,Bhatt,Female,Operations,Operations Manager,Contract,Active,isha.bhatt043@company.com,Ahmedabad,13-10-2023,3062072,KT-041,,EPS1008,Completed,Monthly,28.17,35.2
+EPS1044,Rahul,Bhatt,Male,HR,HR Executive,Part-Time,Active,rahul.bhatt044@corpmail.in,Delhi,17-06-2020,683106,KT-042,,EPS1064,Completed,Monthly,3.06,76.5
+EPS1045,Neha,Srivastava,Female,Legal,Legal Counsel,Contract,Active,neha.srivastava045@corpmail.in,Ahmedabad,24-06-2024,1818520,KT-043,,EPS1020,Active,Quarterly,77.81,77.8
+EPS1046,Ridhi,Desai,Female,Engineering,Tech Lead,Part-Time,Active,ridhi.desai046@eps.in,Delhi,11-08-2022,3146079,KT-044,,EPS1003,On Hold,Monthly,2.44,81.3
+EPS1047,Manish,Choudhary,Male,HR,HR Manager,Full-Time,Active,manish.choudhary047@corpmail.in,Chennai,09-03-2023,2886394,KT-045,,EPS1018,Active,Quarterly,86.09,150
+EPS1049,Zara,Rastogi,Female,Product,Product Manager,Full-Time,On Leave,zara.rastogi049@company.com,Delhi,26-05-2020,1932356,KT-046,,EPS1007,On Hold,Monthly,58.49,59.1
+EPS1050,Ananya,Shah,Female,Operations,Ops Lead,Full-Time,Inactive,ananya.shah050@work.org,Pune,08-11-2022,1855598,KT-047,,EPS1007,Active,Sprint,51.21,85.4
+EPS1051,Nikhil,Tiwari,Male,Finance,Senior Analyst,Full-Time,Active,nikhil.tiwari051@corpmail.in,Delhi,08-06-2022,3316039,KT-048,,EPS1041,Active,Sprint,22.63,25.1
+EPS1052,Rachna,Pillai,Female,Legal,Senior Counsel,Full-Time,Active,rachna.pillai052@company.com,Hyderabad,19-07-2021,1793927,KT-049,,EPS1017,Active,Monthly,80.42,84.7
+EPS1053,Hemant,Rastogi,Male,Sales,Sales Manager,Full-Time,Active,hemant.rastogi053@eps.in,Pune,22-09-2022,1249704,KT-050,,EPS1027,Active,Quarterly,65.78,77.4
+EPS1054,Lokesh,Tiwari,Male,Legal,Legal Manager,Full-Time,Active,lokesh.tiwari054@eps.in,Chennai,12-08-2020,1657091,KT-051,,EPS1043,Completed,Weekly,131.22,150
+EPS1055,Isha,Joshi,Female,HR,HRBP,Full-Time,Active,isha.joshi055@corpmail.in,Mumbai,25-01-2022,2175933,KT-052,,EPS1008,Active,Quarterly,43.13,47.9
+EPS1056,Karan,Tiwari,Male,HR,HR Executive,Full-Time,Active,karan.tiwari056@company.com,Bangalore,28-05-2022,703847,KT-053,,EPS1037,On Hold,Monthly,20.4,68
+EPS1057,Lata,Saxena,Female,Sales,Sales Executive,Part-Time,Inactive,lata.saxena057@eps.in,Mumbai,11-10-2024,562943,KT-054,,EPS1027,Active,Monthly,11.19,13.2
+EPS1058,Bharat,Mehta,Male,Legal,Senior Counsel,Contract,Active,bharat.mehta058@eps.in,Pune,11-04-2018,3347779,KT-055,,EPS1017,Active,Monthly,75.96,80
+EPS1059,Vikram,Joshi,Male,Operations,Ops Lead,Part-Time,Active,vikram.joshi059@eps.in,Chennai,28-01-2019,2573495,KT-056,,EPS1043,On Hold,Monthly,1.65,1.7
+EPS1060,Sanjay,Pillai,Male,Product,Senior PM,Full-Time,Active,sanjay.pillai060@eps.in,Jaipur,28-08-2020,2241202,KT-057,,EPS1012,Completed,Monthly,79.02,83.2
+EPS1061,Isha,Kumar,Female,Sales,Sales Manager,Full-Time,Active,isha.kumar061@eps.in,Bangalore,06-06-2023,876933,KT-058,,EPS1006,Active,Quarterly,6.28,150
+EPS1062,Lata,Iyer,Female,Sales,Senior Sales Executive,Full-Time,On Leave,lata.iyer062@corpmail.in,Mumbai,18-06-2021,3483946,KT-059,,EPS1045,Active,Monthly,75.55,83.9
+EPS1063,Ekta,Tiwari,Female,Product,Product Manager,Part-Time,Active,ekta.tiwari063@corpmail.in,Ahmedabad,10-11-2024,1053080,KT-060,,EPS1065,Active,Quarterly,74.77,124.6
+EPS1065,Aditi,Naik,Female,Marketing,Marketing Executive,Full-Time,Active,aditi.naik065@company.com,Jaipur,04-03-2022,2033476,KT-061,,EPS1029,Active,Monthly,91.99,92
+EPS1066,Lokesh,Bhatt,Male,Marketing,Marketing Executive,Contract,On Leave,lokesh.bhatt066@eps.in,Mumbai,28-12-2019,2592695,KT-062,,EPS1018,Active,Sprint,0.88,29.3
+EPS1067,Vivek,Bhatia,Male,Product,Product Director,Full-Time,Inactive,vivek.bhatia067@corpmail.in,Delhi,15-07-2020,564745,KT-063,,EPS1025,Active,Sprint,0.5,16.7
+EPS1068,Hemant,Iyer,Male,Finance,Financial Analyst,Contract,Active,hemant.iyer068@eps.in,Pune,13-11-2024,2075241,KT-064,,EPS1025,Completed,Monthly,26.38,27.8
+EPS1069,Karan,Desai,Male,Sales,Sales Manager,Full-Time,Active,karan.desai069@eps.in,Hyderabad,01-04-2024,1986059,KT-065,,EPS1015,On Hold,Quarterly,56.54,62.8
+EPS1070,Pawan,Menon,Male,Product,Senior PM,Full-Time,Active,pawan.menon070@corpmail.in,Hyderabad,21-07-2024,1157346,KT-066,,EPS1070,On Hold,Weekly,30.29,101
+EPS1016,Abhishek,Joshi,Male,Finance,Senior Analyst,Full-Time,Active,abhishek.joshi016@company.com,Hyderabad,12-10-2021,2465080,KT-067,,EPS1020,Active,Quarterly,69.13,69.1
+EPS1032,Charu,Agarwal,Female,Engineering,Tech Lead,Full-Time,Inactive,charu.agarwal032@company.com,Ahmedabad,08-08-2023,2652451,KT-068,,EPS1051,Active,Monthly,80.45,84.7
+EPS1048,Vani,Mehta,Female,Finance,Finance Manager,Contract,Inactive,vani.mehta048@eps.in,Jaipur,23-03-2022,2898177,KT-069,,EPS1018,On Hold,Monthly,34.29,38.1
+EPS1064,Vikram,Tiwari,Male,Finance,Financial Analyst,Contract,On Leave,vikram.tiwari064@company.com,Pune,04-08-2022,877119,KT-070,,EPS1065,On Hold,Monthly,35.29,117.6
+EPS1072,Mahan,Kumar,Male,IT,Intern,Part-Time,Active,mahan@gmail.com,Jaipur,26-03-2026,12000,KT-072,Project,EPS1072,Active,Weekly,33,44
+EPS1073,Ajay,Rawal,Male,Finance,Analyst,Full-Time,Active,ajay@gmail.com,Jaipur,27-03-2026,40000,KT-073,BALANCE CHECK,EPS1073,Completed,Monthly,56,64
+EPS1074,sachin,gupta,male,it,intern,Part-Time,Active,sachin@gmail.com,jaipur,28-03-2026,10000,KT-074,project,EPS1074,Active,Weekly,44,50
+EPS1075,Prakash,Mehra,Male,Finance,Accounting,Full-Time,Active,prakash@eps.in,Jaipur,27-03-2026,15000,KT-075,Accounts,EPS1075,Active,Weekly,44,80
+EPS1076,Mohit,Jha,Male,IT,Intern,Full-Time,Active,mohit@gmail.com,Jaipur,26-03-2026,15000,KT-076,Assigned Project,EPS1076,Active,Monthly,20,30
+EPS1077,Sahil,Jat,Male,IT,Intern,Full-Time,Active,Sahil@gmail.com,Jaipur,27-03-2026,15000,KT-077,Assigned Project Dev,EPS1077,Active,Monthly,23,35

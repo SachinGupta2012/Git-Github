@@ -1,0 +1,21 @@
+{
+    "first_name": "Sahil",
+    "last_name": "Jat",
+    "gender": "Male",
+    "department": "IT",
+    "role": "Intern",
+    "employment_type": "Full-Time",
+    "status": "Active",
+    "email": "Sahil@gmail.com",
+    "location": "Jaipur",
+    "join_date": "27-03-2026",
+    "basic_salary": "15000",
+    "employee_id": "EPS1077",
+    "kpi_name": "Assigned Project Dev",
+    "assignment_status": "Active",
+    "review_frequency": "Monthly",
+    "achieved_value": "23",
+    "progress_percent": "35",
+    "kpi_id": "KT-077",
+    "assigned_by": "EPS1077"
+}
