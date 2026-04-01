@@ -200,6 +200,8 @@ def main():
 
     else:
         parser.print_help()
+        print("Feature A logic")
+
         print("Feature B logic")
 
 
