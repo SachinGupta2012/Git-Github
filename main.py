@@ -200,6 +200,7 @@ def main():
 
     else:
         parser.print_help()
+        print("Feature A logic")
 
 
 if __name__ == "__main__":
